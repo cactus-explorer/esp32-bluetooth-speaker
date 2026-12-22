@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# PlatformIO
+.pio/
+.vscode/
+*.old
+spiffs/
+include/README
+lib/README
+test/README
+sdkconfig.*
+!sdkconfig.defaults
